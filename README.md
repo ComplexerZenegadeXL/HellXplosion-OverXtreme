@@ -9,7 +9,8 @@ TBA
 * several changes on music
 * overall balancing,and more...
 # What else is planned in the future:
-* Implement all realm667 monsters.
-* Add vehicles and support for friendly NPCs to use them.
-* Implement canon doom monsters like Doom RPG monsters,doom 4(cancelled) monsters,2016,Eternal and Dark ages monsters.
+* Implement remaining realm667 monsters.
+* Vehicle support invasion style
+* Implement some canon doom monsters like Doom RPG,2016 and Eternal.
 * New enemies and bosses overtime.
+* Overall balancing and new runes
