@@ -5,12 +5,7 @@
 # Download:
 TBA
 # What this fork does:
-* Merge nexus infinity content into one.
-* several changes on music
-* overall balancing,and more...
-# What else is planned in the future:
-* Implement remaining realm667 monsters.
-* Vehicle support invasion style
-* Implement some canon doom monsters like Doom RPG,2016 and Eternal.
-* New enemies and bosses overtime.
-* Overall balancing and new runes
+* Merge nexus infinity content into one (Including infinity gods addon).
+* Batches as separate releases.
+* several changes on music.
+* overall balancing and more...
