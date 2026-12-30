@@ -7,5 +7,6 @@ TBA
 # What this fork does:
 * Merge nexus infinity content into one (Including infinity gods addon).
 * Batches as separate releases.
-* several changes on music.
-* overall balancing and more...
+* Several changes on music.
+* Overall balancing and more...
+* More Monsters.
